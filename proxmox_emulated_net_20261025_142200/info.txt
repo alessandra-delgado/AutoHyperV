@@ -1,0 +1,40 @@
+label=proxmox_emulated_net server=192.168.137.10 runs=5 dur=60 tests=net
+notes=hardware assisted (cpu, mem) and emulated (disk, net), net: vm -> host
+date_utc=2026-10-25 14:22:00
+--- system
+Linux proxmox 7.0.0-38-generic #38~24.04.4-Ubuntu SMP PREEMPT_DYNAMIC Mon Sep 14 16:37:11 UTC 2 x86_64 x86_64 x86_64 GNU/Linux
+virt=kvm
+os=Ubuntu 24.04.5 LTS
+governor=n/a
+epp=n/a
+no_turbo=n/a
+--- cpu/mem
+CPU(s):                                  4
+Model name:                              12th Gen Intel(R) Core(TM) i9-12900KF
+Thread(s) per core:                      1
+Core(s) per socket:                      4
+Virtualization:                          VT-x
+Hypervisor vendor:                       KVM
+Virtualization type:                     full
+cpu_flags_virt=hypervisor vmx 
+               total        used        free      shared  buff/cache   available
+Mem:            3910         515        3082           5         540        3395
+--- disk (testdir=./bench_data fs=ext4 direct_io=1)
+/dev/sda2        49G   11G   36G  24% /
+NAME  SIZE ROTA MODEL
+sda    50G    1 QEMU HARDDISK
+sr0   5.8G    1 QEMU DVD-ROM
+--- network (nic=ens18)
+driver: e1000
+version: 7.0.0-38-generic
+firmware-version: 
+expansion-rom-version: 
+	Speed: 1000Mb/s
+	Duplex: Full
+mtu=1500
+--- tool versions
+sysbench: sysbench 1.0.20
+fio: fio-3.36
+iperf3: iperf 3.16 (cJSON 1.7.15)
+iozone: Version $Revision: 3.506 $
+power_profile=balanced (expected balanced)

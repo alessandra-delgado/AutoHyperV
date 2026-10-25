@@ -1,0 +1,39 @@
+label=virtual_box_paravirtual_net server=192.168.137.226 runs=5 dur=60 tests=net
+notes=cpu, mem -> hardware assisted, disk,network -> paravirtualized, net tests -> vm to host
+date_utc=2026-10-25 09:04:15
+--- system
+Linux vboxuser-VirtualBox 7.0.0-38-generic #38~24.04.4-Ubuntu SMP PREEMPT_DYNAMIC Mon Sep 14 16:37:11 UTC 2 x86_64 x86_64 x86_64 GNU/Linux
+virt=oracle
+os=Ubuntu 24.04.5 LTS
+governor=n/a
+epp=n/a
+no_turbo=n/a
+--- cpu/mem
+CPU(s):                                  4
+Model name:                              12th Gen Intel(R) Core(TM) i9-12900KF
+Thread(s) per core:                      1
+Core(s) per socket:                      4
+Hypervisor vendor:                       KVM
+Virtualization type:                     full
+cpu_flags_virt=hypervisor 
+               total        used        free      shared  buff/cache   available
+Mem:            3910         596        2763           1         778        3314
+--- disk (testdir=./bench_data fs=ext4 direct_io=1)
+/dev/sda2        50G   11G   37G  22% /
+NAME  SIZE ROTA MODEL
+sda  50.6G    1 HARDDISK
+sr0  58.6M    1 VBOX CD-ROM
+--- network (nic=enp0s3)
+driver: virtio_net
+version: 1.0.0
+firmware-version: 
+expansion-rom-version: 
+	Speed: Unknown!
+	Duplex: Unknown! (255)
+mtu=1500
+--- tool versions
+sysbench: sysbench 1.0.20
+fio: fio-3.36
+iperf3: iperf 3.16 (cJSON 1.7.15)
+iozone: Version $Revision: 3.506 $
+power_profile=balanced (expected balanced)

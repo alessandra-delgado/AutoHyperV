@@ -1,0 +1,21 @@
+overhead %: positive = worse than reference (virtual_box_emulated_net)
+
+test                   metric                  virtual_box_emulated_net virtual_box_paravirtual_net     ovh%        proxmox_emulated_net     ovh%     proxmox_paravirtual_net     ovh%
+net_ping               loss_pct                                   0.000                       0.000        -                       0.000        -                       0.000        -
+net_ping               rtt_avg_ms                                 0.574                       0.282   -50.87                       0.235   -59.09                       0.180   -68.59
+net_ping               rtt_mdev_ms                                2.037                       0.049   -97.59                       0.043   -97.91                       0.050   -97.55
+net_tcp                retransmits                                0.000                       0.800        -                       0.000        -                       0.000        -
+net_tcp                throughput_Mbps                        30578.549                   26708.836    12.65                    4425.178    85.53                   95858.374  -213.48
+net_tcp_rev            retransmits                           202949.800                  654163.800   222.33                    2947.000   -98.55                       0.000  -100.00
+net_tcp_rev            throughput_Mbps                         6234.425                   19939.210  -219.82                    9694.248   -55.50                   94225.142 -1411.37
+net_udp_1G             jitter_ms                                  0.004                       0.008   115.38                       0.001   -82.05                       0.001   -84.62
+net_udp_1G             loss_pct                                   0.020                       0.014   -32.51                       0.001   -97.54                       0.000  -100.00
+net_udp_1G             throughput_Mbps                          997.862                     998.347    -0.05                     999.987    -0.21                     999.983    -0.21
+net_udp_500M           jitter_ms                                  0.006                       0.007     6.25                       0.001   -89.06                       0.001   -87.50
+net_udp_500M           loss_pct                                   0.050                       0.018   -64.52                       0.000  -100.00                       0.000  -100.00
+net_udp_500M           throughput_Mbps                          499.148                     498.236     0.18                     499.993    -0.17                     499.991    -0.17
+net_udp_800M           jitter_ms                                  0.020                       0.004   -82.09                       0.001   -93.53                       0.001   -97.01
+net_udp_800M           loss_pct                                   0.008                       0.008     1.25                       0.000   -97.50                       0.000  -100.00
+net_udp_800M           throughput_Mbps                          800.280                     799.920     0.04                     799.989     0.04                     799.981     0.04
+
+written: ./compare.csv

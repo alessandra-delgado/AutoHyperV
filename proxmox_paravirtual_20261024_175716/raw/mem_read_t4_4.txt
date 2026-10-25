@@ -1,0 +1,37 @@
+sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 4
+Initializing random number generator from current time
+
+
+Running memory speed test with the following options:
+  block size: 262144KiB
+  total size: 104857600MiB
+  operation: read
+  scope: local
+
+Initializing worker threads...
+
+Threads started!
+
+Total operations: 16157 (  269.24 per second)
+
+4136192.00 MiB transferred (68925.79 MiB/sec)
+
+
+General statistics:
+    total time:                          60.0085s
+    total number of events:              16157
+
+Latency (ms):
+         min:                                   13.84
+         avg:                                   14.86
+         max:                                   16.59
+         95th percentile:                       15.00
+         sum:                               240014.86
+
+Threads fairness:
+    events (avg/stddev):           4039.2500/29.83
+    execution time (avg/stddev):   60.0037/0.00
+

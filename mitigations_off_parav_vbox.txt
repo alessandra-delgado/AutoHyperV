@@ -1,0 +1,194 @@
+vboxuser@vboxuser-VirtualBox:~/byte-unixbench/UnixBench$ ./Run syscall context1 pipe -c 1 -i 5 | tee ~/ub_default.txt
+make all
+make[1]: Entering directory '/home/vboxuser/byte-unixbench/UnixBench'
+make distr
+make[2]: Entering directory '/home/vboxuser/byte-unixbench/UnixBench'
+Checking distribution of files
+./pgms  exists
+./src  exists
+./testdir  exists
+./tmp  exists
+./results  exists
+make[2]: Leaving directory '/home/vboxuser/byte-unixbench/UnixBench'
+make programs
+make[2]: Entering directory '/home/vboxuser/byte-unixbench/UnixBench'
+make[2]: Nothing to be done for 'programs'.
+make[2]: Leaving directory '/home/vboxuser/byte-unixbench/UnixBench'
+make[1]: Leaving directory '/home/vboxuser/byte-unixbench/UnixBench'
+sh: 1: 3dinfo: not found
+
+   #    #  #    #  #  #    #          #####   ######  #    #   ####   #    #
+   #    #  ##   #  #   #  #           #    #  #       ##   #  #    #  #    #
+   #    #  # #  #  #    ##            #####   #####   # #  #  #       ######
+   #    #  #  # #  #    ##            #    #  #       #  # #  #       #    #
+   #    #  #   ##  #   #  #           #    #  #       #   ##  #    #  #    #
+    ####   #    #  #  #    #          #####   ######  #    #   ####   #    #
+
+   Version 6.0.1                      Based on the Byte Magazine Unix Benchmark
+
+   Multi-CPU version                  Version 5 revisions by Ian Smith,
+                                      Sunnyvale, CA, USA
+   May 19, 2026                       johantheghost at yahoo period com
+
+------------------------------------------------------------------------------
+   Use directories for:
+      * File I/O tests (named fs***) = /home/vboxuser/byte-unixbench/UnixBench/tmp
+      * Results                      = /home/vboxuser/byte-unixbench/UnixBench/results
+------------------------------------------------------------------------------
+
+
+1 x System Call Overhead  1 2 3 4 5
+
+1 x Pipe-based Context Switching  1 2 3 4 5
+
+1 x Pipe Throughput  1 2 3 4 5
+
+========================================================================
+   BYTE UNIX Benchmarks (Version 6.0.1)
+
+   System: vboxuser-VirtualBox: GNU/Linux
+   OS: GNU/Linux -- 7.0.0-38-generic -- #38~24.04.4-Ubuntu SMP PREEMPT_DYNAMIC Mon Sep 14 16:37:11 UTC 2
+   Machine: x86_64 (x86_64)
+   Language: en_US.utf8 (charmap="UTF-8", collate="UTF-8")
+   CPU 0: 12th Gen Intel(R) Core(TM) i9-12900KF (6374.4 bogomips)
+          Hyper-Threading, x86-64, MMX, Physical Address Ext, SYSENTER/SYSEXIT, SYSCALL/SYSRET
+   CPU 1: 12th Gen Intel(R) Core(TM) i9-12900KF (6374.4 bogomips)
+          Hyper-Threading, x86-64, MMX, Physical Address Ext, SYSENTER/SYSEXIT, SYSCALL/SYSRET
+   CPU 2: 12th Gen Intel(R) Core(TM) i9-12900KF (6374.4 bogomips)
+          Hyper-Threading, x86-64, MMX, Physical Address Ext, SYSENTER/SYSEXIT, SYSCALL/SYSRET
+   CPU 3: 12th Gen Intel(R) Core(TM) i9-12900KF (6374.4 bogomips)
+          Hyper-Threading, x86-64, MMX, Physical Address Ext, SYSENTER/SYSEXIT, SYSCALL/SYSRET
+   16:56:16 up 9 min,  2 users,  load average: 0.03, 0.02, 0.00; runlevel 2026-10-25
+
+------------------------------------------------------------------------
+Benchmark Run: Sun Oct 25 2026 16:56:16 - 16:59:33
+4 CPUs in system; running 1 parallel copy of tests
+
+Pipe Throughput                             2117559.3 lps   (10.0 s, 4 samples)
+Pipe-based Context Switching                 109733.0 lps   (10.0 s, 4 samples)
+System Call Overhead                        1179415.5 lps   (10.0 s, 4 samples)
+
+System Benchmarks Partial Index              BASELINE       RESULT    INDEX
+Pipe Throughput                               12440.0    2117559.3   1702.2
+Pipe-based Context Switching                   4000.0     109733.0    274.3
+System Call Overhead                          15000.0    1179415.5    786.3
+                                                                   ========
+System Benchmarks Index Score (Partial Only)                          716.1
+
+
+
+vboxuser@vboxuser-VirtualBox:~/byte-unixbench/UnixBench$ sudo update-grub
+Sourcing file `/etc/default/grub'
+Generating grub configuration file ...
+Found linux image: /boot/vmlinuz-7.0.0-38-generic
+Found initrd image: /boot/initrd.img-7.0.0-38-generic
+Found memtest86+x64 image: /boot/memtest86+x64.bin
+Warning: os-prober will not be executed to detect other bootable partitions.
+Systems on them will not be added to the GRUB boot configuration.
+Check GRUB_DISABLE_OS_PROBER documentation entry.
+Adding boot menu entry for UEFI Firmware Settings ...
+done
+vboxuser@vboxuser-VirtualBox:~/byte-unixbench/UnixBench$ sudo reboot
+
+Broadcast message from root@vboxuser-VirtualBox on pts/1 (Sun 2026-10-25 17:01:15 WET):
+
+The system will reboot now!
+
+vboxuser@vboxuser-VirtualBox:~/byte-unixbench/UnixBench$ client_loop: send disconnect: Connection reset
+PS C:\Users\yana> ssh vboxuser@192.168.137.192
+vboxuser@192.168.137.192's password:
+Welcome to Ubuntu 24.04.5 LTS (GNU/Linux 7.0.0-38-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/pro
+
+Expanded Security Maintenance for Applications is not enabled.
+
+0 updates can be applied immediately.
+
+2 additional security updates can be applied with ESM Apps.
+Learn more about enabling ESM Apps service at https://ubuntu.com/esm
+
+Last login: Sun Oct 25 16:55:05 2026 from 192.168.137.1
+vboxuser@vboxuser-VirtualBox:~$ cat /proc/cmdline
+BOOT_IMAGE=/boot/vmlinuz-7.0.0-38-generic root=UUID=b425014d-e3e5-4a81-b994-aaae7bd75c2f ro quiet splash mitigations=off
+vboxuser@vboxuser-VirtualBox:~$ grep . /sys/devices/system/cpu/vulnerabilities/meltdown
+Vulnerable
+vboxuser@vboxuser-VirtualBox:~$ cd ~/byte-unixbench/UnixBench
+./Run syscall context1 pipe -c 1 -i 5 | tee ~/ub_nomitig.txt
+make all
+make[1]: Entering directory '/home/vboxuser/byte-unixbench/UnixBench'
+make distr
+make[2]: Entering directory '/home/vboxuser/byte-unixbench/UnixBench'
+Checking distribution of files
+./pgms  exists
+./src  exists
+./testdir  exists
+./tmp  exists
+./results  exists
+make[2]: Leaving directory '/home/vboxuser/byte-unixbench/UnixBench'
+make programs
+make[2]: Entering directory '/home/vboxuser/byte-unixbench/UnixBench'
+make[2]: Nothing to be done for 'programs'.
+make[2]: Leaving directory '/home/vboxuser/byte-unixbench/UnixBench'
+make[1]: Leaving directory '/home/vboxuser/byte-unixbench/UnixBench'
+sh: 1: 3dinfo: not found
+
+   #    #  #    #  #  #    #          #####   ######  #    #   ####   #    #
+   #    #  ##   #  #   #  #           #    #  #       ##   #  #    #  #    #
+   #    #  # #  #  #    ##            #####   #####   # #  #  #       ######
+   #    #  #  # #  #    ##            #    #  #       #  # #  #       #    #
+   #    #  #   ##  #   #  #           #    #  #       #   ##  #    #  #    #
+    ####   #    #  #  #    #          #####   ######  #    #   ####   #    #
+
+   Version 6.0.1                      Based on the Byte Magazine Unix Benchmark
+
+   Multi-CPU version                  Version 5 revisions by Ian Smith,
+                                      Sunnyvale, CA, USA
+   May 19, 2026                       johantheghost at yahoo period com
+
+------------------------------------------------------------------------------
+   Use directories for:
+      * File I/O tests (named fs***) = /home/vboxuser/byte-unixbench/UnixBench/tmp
+      * Results                      = /home/vboxuser/byte-unixbench/UnixBench/results
+------------------------------------------------------------------------------
+
+
+1 x System Call Overhead  1 2 3 4 5
+
+1 x Pipe-based Context Switching  1 2 3 4 5
+
+1 x Pipe Throughput  1 2 3 4 5
+
+========================================================================
+   BYTE UNIX Benchmarks (Version 6.0.1)
+
+   System: vboxuser-VirtualBox: GNU/Linux
+   OS: GNU/Linux -- 7.0.0-38-generic -- #38~24.04.4-Ubuntu SMP PREEMPT_DYNAMIC Mon Sep 14 16:37:11 UTC 2
+   Machine: x86_64 (x86_64)
+   Language: en_US.utf8 (charmap="UTF-8", collate="UTF-8")
+   CPU 0: 12th Gen Intel(R) Core(TM) i9-12900KF (6374.4 bogomips)
+          Hyper-Threading, x86-64, MMX, Physical Address Ext, SYSENTER/SYSEXIT, SYSCALL/SYSRET
+   CPU 1: 12th Gen Intel(R) Core(TM) i9-12900KF (6374.4 bogomips)
+          Hyper-Threading, x86-64, MMX, Physical Address Ext, SYSENTER/SYSEXIT, SYSCALL/SYSRET
+   CPU 2: 12th Gen Intel(R) Core(TM) i9-12900KF (6374.4 bogomips)
+          Hyper-Threading, x86-64, MMX, Physical Address Ext, SYSENTER/SYSEXIT, SYSCALL/SYSRET
+   CPU 3: 12th Gen Intel(R) Core(TM) i9-12900KF (6374.4 bogomips)
+          Hyper-Threading, x86-64, MMX, Physical Address Ext, SYSENTER/SYSEXIT, SYSCALL/SYSRET
+   17:02:34 up 1 min,  2 users,  load average: 0.24, 0.11, 0.04; runlevel 2026-10-25
+
+------------------------------------------------------------------------
+Benchmark Run: Sun Oct 25 2026 17:02:34 - 17:05:51
+4 CPUs in system; running 1 parallel copy of tests
+
+Pipe Throughput                             4273004.5 lps   (10.1 s, 4 samples)
+Pipe-based Context Switching                 109823.7 lps   (10.0 s, 4 samples)
+System Call Overhead                        3009160.1 lps   (10.0 s, 4 samples)
+
+System Benchmarks Partial Index              BASELINE       RESULT    INDEX
+Pipe Throughput                               12440.0    4273004.5   3434.9
+Pipe-based Context Switching                   4000.0     109823.7    274.6
+System Call Overhead                          15000.0    3009160.1   2006.1
+                                                                   ========
+System Benchmarks Index Score (Partial Only)                         1236.8

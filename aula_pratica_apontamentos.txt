@@ -1,0 +1,17 @@
+
+hypervisor type 1 (nativo) : xenserver, hardware
+
+hypervisor type 2 (host-based) : virtual-box <-> so <-> hardware
+
+single-node : só uma máquina
+
+promox melhor
+
+benchmarks : ler dissertação
+
+max 8 paginas
+
+soluções: pen-drive, dual boot, disco externo
+
+
+debian. mintx	

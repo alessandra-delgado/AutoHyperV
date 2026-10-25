@@ -1,0 +1,17 @@
+test,metric,virtual_box_emulated_net,virtual_box_paravirtual_net,virtual_box_paravirtual_net_overhead_%,proxmox_emulated_net,proxmox_emulated_net_overhead_%,proxmox_paravirtual_net,proxmox_paravirtual_net_overhead_%
+net_ping,loss_pct,0.0000,0.0000,,0.0000,,0.0000,
+net_ping,rtt_avg_ms,0.5744,0.2822,-50.8705,0.2350,-59.0877,0.1804,-68.5933
+net_ping,rtt_mdev_ms,2.0374,0.0492,-97.5852,0.0426,-97.9091,0.0500,-97.5459
+net_tcp,retransmits,0.0000,0.8000,,0.0000,,0.0000,
+net_tcp,throughput_Mbps,30578.5489,26708.8363,12.6550,4425.1776,85.5285,95858.3743,-213.4824
+net_tcp_rev,retransmits,202949.8000,654163.8000,222.3279,2947.0000,-98.5479,0.0000,-100.0000
+net_tcp_rev,throughput_Mbps,6234.4248,19939.2103,-219.8244,9694.2483,-55.4955,94225.1424,-1411.3687
+net_udp_1G,jitter_ms,0.0039,0.0084,115.3846,0.0007,-82.0513,0.0006,-84.6154
+net_udp_1G,loss_pct,0.0203,0.0137,-32.5123,0.0005,-97.5369,0.0000,-100.0000
+net_udp_1G,throughput_Mbps,997.8616,998.3469,-0.0486,999.9870,-0.2130,999.9826,-0.2126
+net_udp_500M,jitter_ms,0.0064,0.0068,6.2500,0.0007,-89.0625,0.0008,-87.5000
+net_udp_500M,loss_pct,0.0496,0.0176,-64.5161,0.0000,-100.0000,0.0000,-100.0000
+net_udp_500M,throughput_Mbps,499.1479,498.2365,0.1826,499.9932,-0.1693,499.9910,-0.1689
+net_udp_800M,jitter_ms,0.0201,0.0036,-82.0896,0.0013,-93.5323,0.0006,-97.0149
+net_udp_800M,loss_pct,0.0080,0.0081,1.2500,0.0002,-97.5000,0.0000,-100.0000
+net_udp_800M,throughput_Mbps,800.2797,799.9201,0.0449,799.9893,0.0363,799.9805,0.0374
